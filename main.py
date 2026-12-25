@@ -395,6 +395,12 @@ def draw():
     polygon([(971, 682), (1001, 661), (987, 704)], (244, 232, 208), ink, 4)
 
 
+    # Small gold glints add a little sparkle to the tree.
+    for x, y in [(790, 210), (880, 160), (950, 300), (760, 330)]:
+        ellipse(x, y, 4, 4, (244, 204, 88))
+    # Soft grounding shadow beneath the platter.
+    ellipse(800, 858, 150, 20, (70, 35, 30))
+
     # Caption plaque with clean, hand-built block letters.
     rect(53, 55, 455, 116, (35, 31, 35))
     rect(59, 61, 449, 110, (250, 226, 175), ink, 4)
